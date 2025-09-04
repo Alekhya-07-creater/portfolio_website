@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Divvela Naga Lakshmi Alekhya | Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Montserrat', sans-serif;
+      background: #fdfdfd;
+      color: #333;
+      scroll-behavior: smooth;
+    }
+
+    header {
+      background: linear-gradient(to right, #3a1c71, #d76d77, #ffaf7b);
+      color: white;
+      text-align: center;
+      padding: 60px 20px;
+    }
+
+    .profile-img {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 4px solid #fff;
+      box-shadow: 0 0 20px rgba(0,0,0,0.3);
+      margin-bottom: 20px;
+    }
+
+    header h1 { font-size: 2.5em; margin-bottom: 10px; }
+    header p { font-size: 1.2em; font-weight: 300; }
+
+    nav {
+      background: #fff;
+      padding: 10px 0;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    nav ul li { margin: 10px 20px; }
+    nav ul li a {
+      text-decoration: none;
+      color: #333;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+    nav ul li a:hover { color: #d76d77; }
+
+    main {
+      max-width: 1000px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+
+    section { margin-bottom: 60px; }
+    h2 {
+      font-size: 2em;
+      color: #3a1c71;
+      margin-bottom: 15px;
+      border-bottom: 3px solid #ffaf7b;
+      display: inline-block;
+      padding-bottom: 5px;
+    }
+
+    p { margin-bottom: 15px; line-height: 1.8; }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      margin-top: 20px;
+    }
+
+    .project {
+      position: relative;
+      overflow: hidden;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      cursor: pointer;
+    }
+
+    .project img {
+      width: 100%;
+      display: block;
+      transition: transform 0.3s ease;
+    }
+
+    .project:hover img {
+      transform: scale(1.05);
+    }
+
+    .project-title {
+      position: absolute;
+      bottom: 0;
+      background: rgba(0, 0, 0, 0.6);
+      color: #fff;
+      width: 100%;
+      text-align: center;
+      padding: 10px;
+      font-weight: bold;
+    }
+
+    .contact-info li {
+      list-style: none;
+      margin-bottom: 10px;
+      font-size: 1.1em;
+    }
+
+    .contact-info li i {
+      margin-right: 10px;
+      color: #3a1c71;
+    }
+
+    .skill-bar {
+      margin-bottom: 15px;
+    }
+
+    .skill-bar span {
+      font-weight: bold;
+    }
+
+    .bar {
+      background: #ddd;
+      height: 10px;
+      border-radius: 5px;
+      overflow: hidden;
+      margin-top: 5px;
+    }
+
+    .bar-fill {
+      height: 100%;
+      width: 0;
+      background: linear-gradient(to right, #3a1c71, #d76d77);
+      animation: fill 2s ease-in forwards;
+    }
+
+    @keyframes fill {
+      0% { width: 0; }
+      100% { width: var(--percent); }
+    }
+
+    .resume-btn {
+      display: inline-block;
+      background: #3a1c71;
+      color: white;
+      padding: 10px 20px;
+      border-radius: 25px;
+      text-decoration: none;
+      margin-top: 20px;
+      transition: background 0.3s;
+    }
+
+    .resume-btn:hover {
+      background: #d76d77;
+    }
+
+    footer {
+      background: #3a1c71;
+      color: white;
+      text-align: center;
+      padding: 20px 10px;
+    }
+
+    a {
+      color: #0077b5;
+    }
+
+    @media (max-width: 600px) {
+      header h1 { font-size: 2em; }
+      nav ul li { margin: 10px; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <img src="pic.jpg" alt="Profile Picture" class="profile-img" />
+    <h1>Divvela Naga Lakshmi Alekhya</h1>
+    <p>B.Tech in CSE (Data Science) | Passionate Web Developer & Tech Enthusiast</p>
+    <a href="Alekhya_D_Fresher_Resume1.pdf" class="resume-btn" download>Download Resume</a>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Technical Skills</a></li>
+      <li><a href="#internship">Experience</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <section id="about">
+      <h2>About Me</h2>
+      <p>I’m <strong>Divvela Naga Lakshmi Alekhya</strong>, currently pursuing a B.Tech in Artifical Intelligence and Data Science. I am highly motivated, detail-oriented, and passionate about using technology to solve real-world problems.</p>
+      <p>I have a strong enthusiasm for learning emerging technologies and am committed to continuous improvement. I actively engage in group discussions to broaden my perspectives, enhance collaboration skills, and foster knowledge sharing.</p>
+      <p>Beyond academics, I am a creative individual who enjoys <strong>mandala art, crafting, cooking</strong>, and exploring new places. These interests fuel my creativity and bring balance to my professional journey.</p>
+    </section>
+
+    <section id="skills">
+      <h2>Technical Skills</h2>
+      <div class="skill-bar"><span>HTML & CSS</span><div class="bar"><div class="bar-fill" style="--percent: 90%;"></div></div></div>
+      <div class="skill-bar"><span>JavaScript</span><div class="bar"><div class="bar-fill" style="--percent: 85%;"></div></div></div>
+      <div class="skill-bar"><span>Python</span><div class="bar"><div class="bar-fill" style="--percent: 80%;"></div></div></div>
+      <div class="skill-bar"><span>SQL</span><div class="bar"><div class="bar-fill" style="--percent: 75%;"></div></div></div>
+      <div class="skill-bar"><span>Power BI</span><div class="bar"><div class="bar-fill" style="--percent: 70%;"></div></div></div>
+      <div class="skill-bar"><span>Git & GitHub</span><div class="bar"><div class="bar-fill" style="--percent: 70%;"></div></div></div>
+    </section>
+
+    <section id="internship">
+      <h2>Experience</h2>
+      <p><strong>Web Developer Intern</strong> — Zudio Tech Solutions (Jan–Mar 2025)</p>
+      <p>Worked on building responsive web pages, developing reusable UI components, and collaborating with team members using version control systems like Git. Gained hands-on experience in front-end technologies and agile development practices.</p>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="gallery">
+        <a class="project" href="https://github.com/yourname/project1" target="_blank"><img src="project1.jpg" alt="Project 1" /><div class="project-title">AI Air Quality Monitor</div></a>
+        <a class="project" href="https://github.com/yourname/project2" target="_blank"><img src="project2.jpg" alt="Project 2" /><div class="project-title">Inventory Web App</div></a>
+        <a class="project" href="https://github.com/yourname/todo-list" target="_blank"><img src="project4.jpg" alt="To-Do App" /><div class="project-title">To-Do List Web App</div></a>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <ul class="contact-info">
+        <li><i class="fas fa-envelope"></i> nagalakshmialekhya3@gmailcom</li>
+        <li><i class="fas fa-phone"></i> +91 837411911511</li>
+        <li><i class="fas fa-map-marker-alt"></i> Guntur, India</li>
+        <li><i class="fab fa-linkedin"></i> <a href="https://linkedin.com/in/your-profile" target="_blank">linkedin.com/in/your-profile</a></li>
+      </ul>
+    </section>
+  </main>
+
+ </footer>
+
+</body>
+</html>
+
